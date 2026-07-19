@@ -1,0 +1,3 @@
+[submodule "verl"]
+	path = verl
+	url = git@github.com:abgruszecki/prog-gpo--verl.git
